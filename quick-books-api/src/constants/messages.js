@@ -11,9 +11,7 @@ const ERROR_MESSAGES = {
 
 const SUCCESS_MESSAGES = {
   FULL_CUSTOMER_SYNC_COMPLETED: 'Full customer sync completed',
-  DELTA_CUSTOMER_SYNC_COMPLETED: 'Delta customer sync completed',
   FULL_INVOICE_SYNC_COMPLETED: 'Full invoice sync completed',
-  DELTA_INVOICE_SYNC_COMPLETED: 'Delta invoice sync completed',
   API_IS_HEALTHY: 'API is healthy',
 };
 
@@ -28,15 +26,9 @@ const LOG_MESSAGES = {
   STARTING_FULL_CUSTOMER_SYNC: 'Starting full customer sync',
   FULL_CUSTOMER_SYNC_COMPLETED_LOG: 'Full customer sync completed',
   ERROR_IN_FULL_CUSTOMER_SYNC: 'Error in full customer sync',
-  STARTING_DELTA_CUSTOMER_SYNC: 'Starting delta customer sync',
-  DELTA_CUSTOMER_SYNC_COMPLETED_LOG: 'Delta customer sync completed',
-  ERROR_IN_DELTA_CUSTOMER_SYNC: 'Error in delta customer sync',
   STARTING_FULL_INVOICE_SYNC: 'Starting full invoice sync',
   FULL_INVOICE_SYNC_COMPLETED_LOG: 'Full invoice sync completed',
   ERROR_IN_FULL_INVOICE_SYNC: 'Error in full invoice sync',
-  STARTING_DELTA_INVOICE_SYNC: 'Starting delta invoice sync',
-  DELTA_INVOICE_SYNC_COMPLETED_LOG: 'Delta invoice sync completed',
-  ERROR_IN_DELTA_INVOICE_SYNC: 'Error in delta invoice sync',
   TOKENS_STORED_SUCCESSFULLY: 'Tokens stored successfully',
   ERROR_STORING_TOKENS: 'Error storing tokens',
   ERROR_RETRIEVING_TOKENS: 'Error retrieving tokens',

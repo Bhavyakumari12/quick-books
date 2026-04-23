@@ -1,7 +1,6 @@
 import Customer from "../models/Customer.js";
 import { setAuthHeader, getCustomers } from "./quickbooksService.js";
 import tokenService from "./tokenService.js";
-import { formatDateForQuickBooks } from "../utils/dateHelper.js";
 import { LOG_MESSAGES } from "../constants/index.js";
 import logger from "../utils/logger.js";
 

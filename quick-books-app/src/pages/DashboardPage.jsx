@@ -1,6 +1,6 @@
 import React, { useState, useCallback, useEffect } from "react";
 import "./DashboardPage.css";
-import { Button, Table, Loader, ErrorMessage } from "../components";
+import { Button, Table, ErrorMessage } from "../components";
 import { formatDate, formatCurrency } from "../utils/formatters";
 import { useAuth } from "../context/AuthContext";
 import * as customerService from "../services/customer.service";
